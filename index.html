@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="NOVA - Connect The World">
+  <title>NOVA - Connect The World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="logo" href="#">NOVA<span>.</span></a>
+  <span class="world-tag">CONNECT THE WORLD 🌍</span>
+  <button id="logoutBtn" class="logout-btn" hidden>Logout</button>
+</header>
+
+<main>
+
+  <!-- AUTHENTICATION -->
+  <section id="authSection" class="auth-section">
+    <div class="hero">
+      <div class="star">✦</div>
+      <p class="eyebrow">WELCOME TO THE FUTURE</p>
+      <h1>One World.<br><span>One NOVA.</span></h1>
+      <p>Share your world. Discover new people. Connect without limits.</p>
+    </div>
+
+    <div class="auth-card">
+      <h2 id="formTitle">Create your account</h2>
+      <p id="formSubtitle">Join millions of possibilities.</p>
+
+      <form id="authForm">
+        <div id="nameGroup" class="field">
+          <label>Username</label>
+          <input id="displayName" type="text"
+            placeholder="Your username" maxlength="30">
+        </div>
+
+        <div class="field">
+          <label>Email address</label>
+          <input id="email" type="email"
+            placeholder="Enter your email" required>
+        </div>
+
+        <div class="field">
+          <label>Password</label>
+          <input id="password" type="password"
+            placeholder="Minimum 8 characters"
+            minlength="8" required>
+        </div>
+
+        <button id="submitBtn" class="primary-btn" type="submit">
+          Create Account
+        </button>
+      </form>
+
+      <p class="switch-text">
+        <span id="switchDescription">Already registered?</span>
+        <button id="switchMode" type="button">Log in</button>
+      </p>
+
+      <button id="forgotBtn" class="forgot-btn" type="button">
+        Forgot password?
+      </button>
+
+      <p id="authMessage" class="message"></p>
+    </div>
+  </section>
+
+  <!-- MAIN APPLICATION -->
+  <section id="appSection" hidden>
+
+    <div class="welcome-bar">
+      <div>
+        <p class="eyebrow">YOUR WORLDWIDE COMMUNITY</p>
+        <h2>Welcome to NOVA</h2>
+      </div>
+      <div class="online-dot">● ONLINE</div>
+    </div>
+
+    <!-- PROFILE -->
+    <section class="panel profile-panel">
+      <div class="profile-heading">
+        <div class="avatar" id="avatar">N</div>
+        <div>
+          <h3 id="profileName">NOVA User</h3>
+          <p id="profileEmail"></p>
+        </div>
+      </div>
+
+      <form id="profileForm">
+        <div class="field">
+          <label>Username</label>
+          <input id="profileUsername" maxlength="30"
+            placeholder="Your username" required>
+        </div>
+
+        <div class="field">
+          <label>About you</label>
+          <textarea id="profileBio" maxlength="160"
+            placeholder="Tell the world about yourself"></textarea>
+        </div>
+
+        <div class="field">
+          <label>Country</label>
+          <input id="profileCountry" maxlength="60"
+            placeholder="Your country">
+        </div>
+
+        <button class="secondary-btn" type="submit">
+          Save Profile
+        </button>
+      </form>
+
+      <p id="profileMessage" class="message"></p>
+    </section>
+
+    <!-- CREATE POST -->
+    <section class="panel create-panel">
+      <h2>Create a post</h2>
+      <p class="muted">Share what's happening in your world.</p>
+
+      <form id="postForm">
+        <textarea id="postText" maxlength="2000"
+          placeholder="What's on your mind?"></textarea>
+
+        <!-- PHOTO AND VIDEO UPLOAD -->
+        <div class="media-upload">
+          <label for="mediaInput" class="media-upload-label">
+            <span class="media-icon">📷</span>
+            <span>
+              <strong>Add photos or videos</strong>
+              <small>Choose media from your device</small>
+            </span>
+          </label>
+
+          <input
+            id="mediaInput"
+            type="file"
+            accept="image/jpeg,image/png,image/webp,video/mp4,video/webm"
+            hidden
+          >
+
+          <div id="mediaPreview" class="media-preview" hidden></div>
+
+          <button
+            id="removeMediaBtn"
+            class="remove-media-btn"
+            type="button"
+            hidden
+          >
+            Remove selected media
+          </button>
+        </div>
+
+        <div class="post-bottom">
+          <span class="muted">Up to 2,000 characters</span>
+          <button id="postBtn" class="primary-btn post-button"
+            type="submit">Publish Post</button>
+        </div>
+      </form>
+
+      <p id="postMessage" class="message"></p>
+    </section>
+
+    <!-- NEWS FEED -->
+    <section class="feed-section">
+      <div class="feed-heading">
+        <div>
+          <p class="eyebrow">DISCOVER THE WORLD</p>
+          <h2>Global Feed 🌍</h2>
+        </div>
+        <span class="live-label">LIVE</span>
+      </div>
+
+      <div id="feed" class="feed">
+        <div class="loading">Loading NOVA posts...</div>
+      </div>
+    </section>
+
+  </section>
+
+</main>
+
+<footer>
+  <strong>NOVA.</strong>
+  <p>One World. One Community. Endless Connections.</p>
+  <p>© 2026 NOVA</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
